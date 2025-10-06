@@ -2,19 +2,24 @@ import { useState } from "react";
 
 // Importa tus componentes fáciles
 import SaludoCard from "./ComponentesFaciles/AASaludoCard";
-/*
 import ContadorLikes from "./ComponentesFaciles/ABContadorLikes";
 import InputPreview from "./ComponentesFaciles/ACInputPreview";
-import GridMascotas from "./ComponentesFaciles/ADGridMascotas";
+/*import GridMascotas from "./ComponentesFaciles/ADGridMascotas";
 import TogglePerfil from "./ComponentesFaciles/AETogglePerfil";
 
+//adicionales modo faciles
+
+
 // Importa tus componentes difíciles
-import SistemaClaroscuro from "./ComponentesDificiles/BASistemaClaroscuro";
-import SelectorCantidad from "./ComponentesDificiles/BBSelectorCantidad";
+*/import SistemaClaroscuro from "./ComponentesDificiles/BASistemaClaroscuro";
+/*import SelectorCantidad from "./ComponentesDificiles/BBSelectorCantidad";
 import SistemaComentarios from "./ComponentesDificiles/BCSistemaComentarios";
 import DropdownCategorias from "./ComponentesDificiles/BDDropdownCategorias";
 import TamañoTexto from "./ComponentesDificiles/BETamañoTexto";
+
+//adicionales modo dificiles
 */
+
 
 export default function App() {
   const [ejercicio, setEjercicio] = useState("1");
@@ -55,12 +60,11 @@ export default function App() {
       {/* Render condicional */}
       <div className="w-full max-w-md">
         {ejercicio === "1" && <SaludoCard nombre="<3" />}
-        {/*
-        {ejercicio === "2" && <ContadorLikes nombre="Coral" />}
-        {ejercicio === "3" && <InputPreview />}
-        {ejercicio === "4" && <GridMascotas />}
+         {ejercicio === "2" && <ContadorLikes nombre="Coral" />}
+         {ejercicio === "3" && <InputPreview />}
+        {/*ejercicio === "4" && <GridMascotas />}
         {ejercicio === "5" && <TogglePerfil />}
-        {ejercicio === "6" && <SistemaClaroscuro />}
+        {*/ejercicio === "6" && <SistemaClaroscuro />/*}
         {ejercicio === "7" && <SelectorCantidad />}
         {ejercicio === "8" && <SistemaComentarios />}
         {ejercicio === "9" && <DropdownCategorias />}
