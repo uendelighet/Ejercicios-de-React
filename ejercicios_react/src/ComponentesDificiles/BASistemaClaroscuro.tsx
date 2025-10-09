@@ -2,56 +2,53 @@ import { useState, useEffect } from "react";
 /*
 Importa los hooks useState y useEffect desde React.
 
-useState → permite manejar si el modo actual es claro u oscuro.
-useEffect → ejecuta código cada vez que cambia el modo, para aplicar los estilos globalmente.
+useState → maneja si el modo oscuro está activado.
+useEffect → sincroniza ese estado con el documento (<html>) para afectar toda la app.
 */
 
 export default function SistemaClaroscuro() {
   /*
-  Declara el componente funcional SistemaClaroscuro y lo exporta como valor por defecto.
-  Este componente permite alternar entre modo claro y oscuro en toda la aplicación.
+  Componente funcional que alterna entre modo claro y oscuro en toda la aplicación.
+  Usa Tailwind CSS para cambiar los estilos globales basándose en la clase "dark".
   */
 
   const [oscuro, setOscuro] = useState(false);
   /*
-  Crea una variable de estado llamada “oscuro” con valor inicial “false”.
+  Estado local “oscuro” con valor inicial “false”.
   - oscuro → indica si el modo oscuro está activo.
-  - setOscuro → cambia entre true (oscuro) y false (claro).
+  - setOscuro → cambia el estado cuando el usuario hace clic.
   */
 
   useEffect(() => {
     /*
-    useEffect se ejecuta cada vez que cambia “oscuro”.
-    Se usa para aplicar o quitar la clase “dark” en el elemento raíz (<html>).
+    Cada vez que “oscuro” cambia, este efecto agrega o elimina la clase “dark”
+    del elemento raíz del documento (<html>).
     */
-
+    const cambioModo = document.documentElement; // <html>
     if (oscuro) {
-      document.documentElement.classList.add("dark");
+      cambioModo.classList.add("dark");
     } else {
-      document.documentElement.classList.remove("dark");
+      cambioModo.classList.remove("dark");
     }
   }, [oscuro]);
   /*
-  Dependencia [oscuro] → este efecto se ejecuta solo cuando el valor cambia.
+  Dependencia [oscuro] → el efecto solo se ejecuta cuando cambia el valor de “oscuro”.
   */
 
   return (
-    <div className="max-w-sm mx-auto mt-6 p-6 border border-gray-200 rounded-2xl shadow-md bg-white dark:bg-gray-800 dark:border-gray-700 transition-colors duration-300">
+    <div className="max-w-sm mx-auto mt-6 p-6 border rounded-2xl shadow-md bg-white dark:bg-gray-800 dark:border-gray-700 transition-colors duration-300">
       {/* 
-      Contenedor principal del card.
+      Card principal.
 
       🔹 Clases Tailwind:
       max-w-sm → ancho máximo pequeño.
       mx-auto → centra horizontalmente.
       mt-6 → margen superior.
-      p-6 → relleno interno.
-      border border-gray-200 → borde gris claro.
-      rounded-2xl → esquinas redondeadas amplias.
-      shadow-md → sombra suave.
-      bg-white → fondo blanco para modo claro.
-      dark:bg-gray-800 → fondo oscuro en modo dark.
-      dark:border-gray-700 → borde más oscuro en modo dark.
-      transition-colors duration-300 → transición suave entre temas.
+      p-6 → padding interno.
+      border rounded-2xl shadow-md → borde y sombra suaves.
+      bg-white → fondo en modo claro.
+      dark:bg-gray-800 → fondo en modo oscuro.
+      transition-colors duration-300 → animación suave entre temas.
       */}
 
       <h2 className="text-xl font-semibold text-gray-800 dark:text-gray-100 mb-4">
@@ -59,8 +56,7 @@ export default function SistemaClaroscuro() {
       </h2>
       {/* 
       Muestra el texto del tema actual.
-      {oscuro ? "🌙 Oscuro" : "☀️ Claro"} → operador ternario que elige el texto según el estado.
-      dark:text-gray-100 → texto claro cuando el modo oscuro está activo.
+      “dark:text-gray-100” cambia el color del texto al activar el modo oscuro.
       */}
 
       <button
@@ -70,31 +66,22 @@ export default function SistemaClaroscuro() {
         Cambiar a modo {oscuro ? "claro ☀️" : "oscuro 🌙"}
       </button>
       {/* 
-      Botón que alterna el tema.
-
-      onClick={() => setOscuro(!oscuro)} → invierte el valor de “oscuro”.
-      🔹 Clases Tailwind:
-      w-full → ancho completo.
-      py-2 → relleno vertical.
-      rounded-lg → esquinas redondeadas.
-      bg-blue-500 → fondo azul.
-      hover:bg-blue-600 → cambia el color al pasar el cursor.
-      text-white → texto blanco.
-      transition-colors duration-200 → animación suave al cambiar color.
+      Botón que invierte el valor de “oscuro” cuando se hace clic.
       */}
     </div>
   );
 }
-// Componente funcional que alterna entre modo claro y oscuro aplicando la clase global "dark" en <html>.
-// Usa Tailwind CSS para definir estilos adaptables según el tema activo.
 
 /*
-| Elemento                       | Función                                                        |
-| ------------------------------ | -------------------------------------------------------------- |
-| `useState(false)`              | Guarda si el modo oscuro está activo.                          |
-| `setOscuro(!oscuro)`           | Alterna entre modo claro y oscuro.                             |
-| `useEffect([...])`             | Aplica o quita la clase “dark” del documento.                  |
-| `document.documentElement`     | Representa la etiqueta raíz `<html>`.                          |
-| `dark:` en Tailwind            | Define estilos que se activan cuando existe la clase “dark”.   |
-| `transition-colors duration-300`| Hace la transición suave al cambiar el tema.                  |
+📘 Resumen de funcionamiento global:
+
+| Elemento                         | Función                                                      |
+| -------------------------------- | ------------------------------------------------------------ |
+| `useState(false)`                | Guarda si el modo oscuro está activado.                      |
+| `setOscuro(!oscuro)`             | Alterna entre claro/oscuro.                                  |
+| `useEffect([...])`               | Aplica la clase “dark” al <html>.                            |
+| `document.documentElement`       | Representa la etiqueta raíz <html>.                          |
+| `dark:` en Tailwind              | Aplica estilos cuando existe la clase “dark”.                |
+| `transition-colors duration-300` | Suaviza la transición entre temas.                           |
 */
+

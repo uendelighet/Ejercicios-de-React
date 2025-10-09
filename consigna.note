@@ -14,21 +14,6 @@ Renderiza un listado de mascotas en formato de grid usando tarjetas. Cada tarjet
 5. Toggle de información de perfil: TogglePerfil.tsx
 Crea una tarjeta de perfil con un botón que permita mostrar u ocultar la información del usuario.
 
-6. Indicador de estado de conexión
-Desarrolla una tarjeta que muestre si un usuario está conectado o desconectado, con un botón para cambiar entre estados.
-
-7. Formulario de registro básico
-Implementa un formulario con campos de nombre y correo electrónico que muestre los datos ingresados en tiempo real debajo de los inputs.
-
-8. Reloj digital en vivo
-Crea un componente que muestre la hora actual y se actualice automáticamente cada segundo.
-
-9. Lista de productos para carrito
-Renderiza una lista de productos en tarjetas, cada una con un botón "Agregar al carrito" que simule la acción.
-
-10. Buscador de usuarios
-Implementa un input de búsqueda que filtre y muestre usuarios en tarjetas basándose en lo que se escriba.
-
 Ejercios Normales (10 ejercicios)
 11. Sistema de tema claro/oscuro: SistemaClaroscuro.tsx
 Desarrolla un toggle que cambie entre modo claro y oscuro en toda la aplicación, modificando los estilos globalmente.
@@ -45,17 +30,37 @@ Desarrolla un selector dropdown que permita elegir entre diferentes categorías 
 15. Control de tamaño de texto: TamañoTexto.tsx
 Crea una tarjeta con texto que tenga botones para aumentar y disminuir el tamaño de la fuente dinámicamente.
 
-16. Catálogo de productos completo
+
+ADICIONALES MODO FACILES: 
+6. Indicador de estado de conexión: IndicaEstado.tsx
+Desarrolla una tarjeta que muestre si un usuario está conectado o desconectado, con un botón para cambiar entre estados.
+
+7. Formulario de registro básico: FormularioRegistro.tsx
+Implementa un formulario con campos de nombre y correo electrónico que muestre los datos ingresados en tiempo real debajo de los inputs.
+
+8. Reloj digital en vivo: RelojVivo.tsx
+Crea un componente que muestre la hora actual y se actualice automáticamente cada segundo.
+
+9. Lista de productos para carrito: ListaProductos.tsx
+Renderiza una lista de productos en tarjetas, cada una con un botón "Agregar al carrito" que simule la acción.
+
+10. Buscador de usuarios: BuscadorUsuarios.tsx
+Implementa un input de búsqueda que filtre y muestre usuarios en tarjetas basándose en lo que se escriba.
+
+
+ADICIONALES MODO DIFILES: 
+
+16. Catálogo de productos completo: ListaProductos.tsx
 Implementa un grid de productos donde cada tarjeta muestre nombre, precio y botón de compra con funcionalidad simulada.
 
-17. Botón de seguir/dejar de seguir
+17. Botón de seguir/dejar de seguir: FollowUnfollow.tsx
 Desarrolla una tarjeta de perfil de usuario con un botón que alterne entre "Seguir" y "Siguiendo".
 
-18. Feed de posts con carga simulada
+18. Feed de posts con carga simulada: FeedPost.tsx
 Crea un componente que simule la carga de posts desde una API usando useEffect con timeout.
 
-19. Carrito de compras con total
+19. Carrito de compras con total: CarritoTotal.tsx
 Implementa un sistema donde se puedan agregar productos a un carrito y se calcule automáticamente el precio total.
 
-20. Lista de tareas con filtros
+20. Lista de tareas con filtros: ListaTareas.tsx
 Implementa un gestor de tareas donde puedas agregar, marcar como completadas y filtrar entre "Todas", "Pendientes" y "Completadas".
