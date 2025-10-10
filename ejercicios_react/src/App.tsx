@@ -71,6 +71,19 @@ import ProgresoCircular from "./ComponentesGPTDOS/ESProgresoCircular";
 import SimuladorMoneda from "./ComponentesGPTDOS/ETSimuladorMoneda";
 import GaleriaHover from "./ComponentesGPTDOS/EUGaleriaHover";
 
+//adicionales con GPT TRES
+import FeedReaccion from "./ComponentesGPTTRES/FAFeedReaccion";
+import ComentariosAnidados from "./ComponentesGPTTRES/FBComentariosAnidados";
+import TiendaFiltroCarrito from "./ComponentesGPTTRES/FCTendaFiltroCarrito";
+import JuegoMemoria from "./ComponentesGPTTRES/FDJuegoMemoria";
+import EditorImagen from "./ComponentesGPTTRES/FEEditorImagenes";
+import SimuladorClimaAPI from "./ComponentesGPTTRES/FFSimuladorClima";
+import PerfilAnimado from "./ComponentesGPTTRES/FGPerfilAnimado";
+import TareasDragDrop from "./ComponentesGPTTRES/FHTareasDragDrop";
+import ChatAuto from "./ComponentesGPTTRES/FIChatAuto";
+import SimuladorVotacion from "./ComponentesGPTTRES/FJSimuladorVotacion";
+
+
 export default function App() {
   const [ejercicio, setEjercicio] = useState("1");
 
@@ -154,6 +167,16 @@ export default function App() {
           <option value="58: Adicional">58. Progreso Circular</option>
           <option value="59: Adicional">59. Simulador Moneda</option>
           <option value="60: Adicional">60. Galería Hover</option>
+          <option value="61: Adicional">61. Feed Reacción</option>
+          <option value="62: Adicional">62. Comentarios Anidados</option>
+          <option value="63: Adicional">63. Tienda Filtro Carrito</option>
+          <option value="64: Adicional">64. Juego Memoria</option>
+          <option value="65: Adicional">65. Editor Imagen</option>
+          <option value="66: Adicional">66. Simulador Clima API</option>
+          <option value="67: Adicional">67. Perfil Animado</option>
+          <option value="68: Adicional">68. Tareas Drag & Drop</option>
+          <option value="69: Adicional">69. Chat Auto</option>
+          <option value="70: Adicional">70. Simulador Votación</option>
         </select>
       </div>
 
@@ -219,6 +242,16 @@ export default function App() {
         {ejercicio === "58: Adicional" && <ProgresoCircular />}
         {ejercicio === "59: Adicional" && <SimuladorMoneda />}
         {ejercicio === "60: Adicional" && <GaleriaHover />}
+        {ejercicio === "61: Adicional" && <FeedReaccion />}
+        {ejercicio === "62: Adicional" && <ComentariosAnidados />}
+        {ejercicio === "63: Adicional" && <TiendaFiltroCarrito />}
+        {ejercicio === "64: Adicional" && <JuegoMemoria />}
+        {ejercicio === "65: Adicional" && <EditorImagen />}
+        {ejercicio === "66: Adicional" && <SimuladorClimaAPI />}
+        {ejercicio === "67: Adicional" && <PerfilAnimado />}
+        {ejercicio === "68: Adicional" && <TareasDragDrop />}
+        {ejercicio === "69: Adicional" && <ChatAuto />}
+        {ejercicio === "70: Adicional" && <SimuladorVotacion />}
    
       </div>
     </div>

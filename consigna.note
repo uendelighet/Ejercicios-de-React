@@ -237,6 +237,12 @@ Permite “comprar” y “vender” monedas virtuales, mostrando balance y fluc
 Mini galería con efecto hover: GaleriaHover.tsx
 Tarjetas con imágenes que al pasar el mouse muestran información adicional con animación.
 
+
+-------------------------------------------------
+
+EJERCICIOS GPT TRES 
+
+
 Ejercicios Difíciles/Creativos (10 ejercicios)
 
 Feed de posts con reacción animada: FeedReaccion.tsx
