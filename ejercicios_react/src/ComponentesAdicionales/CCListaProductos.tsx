@@ -46,6 +46,12 @@ export default function ListaProductos() {
     // producto → se agrega al final del nuevo arreglo.
   };
 
+  const eliminarDelCarrito = (index: number) => {
+    // setCarrito → actualiza el estado.
+    // carrito.filter → crea un nuevo arreglo filtrando todos los productos excepto el que tiene el índice indicado.
+    setCarrito(carrito.filter((_, i) => i !== index));
+  };
+
   // return → indica lo que el componente mostrará visualmente (JSX).
   return (
     <div className="max-w-3xl mx-auto mt-8">
@@ -168,8 +174,22 @@ export default function ListaProductos() {
               // item → representa cada producto agregado.
               // index → número de posición dentro del arreglo.
 
-              <li key={index}>
-                {item.nombre} — ${item.precio.toLocaleString()}
+              <li key={index} className="flex justify-between items-center mb-1">
+                {/* Muestra el nombre y precio del producto */}
+                <span>
+                  {item.nombre} — ${item.precio.toLocaleString()}
+                </span>
+
+                {/* Botón para eliminar el producto del carrito */}
+                <button
+                  onClick={() => eliminarDelCarrito(index)}
+                  className="text-red-500 hover:text-red-700 ml-4"
+                  // onClick → evento que se ejecuta al hacer clic.
+                  // () => eliminarDelCarrito(index) → llama la función con el índice del producto.
+                  // className → estilos Tailwind para el botón.
+                >
+                  Eliminar
+                </button>
               </li>
               // <li> → elemento de lista.
               // key={index} → identificador único basado en la posición.

@@ -50,7 +50,7 @@ Implementa un input de búsqueda que filtre y muestre usuarios en tarjetas basá
 
 ADICIONALES MODO DIFILES: 
 
-16. Catálogo de productos completo: ListaProductos.tsx
+16. Catálogo de productos completo: ListaProductosCompleto.tsx
 Implementa un grid de productos donde cada tarjeta muestre nombre, precio y botón de compra con funcionalidad simulada.
 
 17. Botón de seguir/dejar de seguir: FollowUnfollow.tsx
@@ -64,3 +64,102 @@ Implementa un sistema donde se puedan agregar productos a un carrito y se calcul
 
 20. Lista de tareas con filtros: ListaTareas.tsx
 Implementa un gestor de tareas donde puedas agregar, marcar como completadas y filtrar entre "Todas", "Pendientes" y "Completadas".
+
+-------------------------------------------
+
+EJERCICIOS DEL MR GPT:
+Ejercicios Fáciles (10 ejercicios)
+
+Tarjeta de clima local: ClimaLocal.tsx
+Muestra un mensaje de clima aleatorio (soleado, nublado, lluvia) dentro de una tarjeta. Incluye un botón para cambiar el clima aleatoriamente.
+
+Contador regresivo: ContadorRegresivo.tsx
+Implementa un contador que empiece desde un número dado y disminuya cada segundo hasta cero.
+
+Lista de hobbies: ListaHobbies.tsx
+Muestra una lista de hobbies en tarjetas. Cada hobby tiene un botón que lo marque como “favorito” y cambie de color.
+
+Tarjeta de cita aleatoria: CitaAleatoria.tsx
+Muestra una cita inspiradora aleatoria y un botón para generar otra cita.
+
+Mostrar/ocultar contraseña: TogglePassword.tsx
+Implementa un input de contraseña con un botón que permita mostrar u ocultar el contenido.
+
+Selector de emojis: SelectorEmojis.tsx
+Renderiza varios emojis en botones. Al hacer clic, muestra cuál emoji fue seleccionado debajo.
+
+Mini calculadora suma: CalculadoraSuma.tsx
+Dos inputs numéricos y un botón que muestre la suma de ambos en tiempo real.
+
+Tarjeta de mascota adoptable: MascotaAdoptable.tsx
+Muestra información de una mascota y un botón “Adoptar” que cambie el estado a “Adoptada”.
+
+Indicador de batería: IndicadorBateria.tsx
+Muestra un porcentaje de batería y un botón para aumentar o disminuir la carga simulada.
+
+Frase motivacional diaria: FraseDiaria.tsx
+Muestra una frase basada en el día de la semana (lunes motivador, viernes relajado, etc.).
+
+Ejercicios Normales (10 ejercicios)
+
+Toggle de notificaciones: ToggleNotificaciones.tsx
+Crea una tarjeta con el estado de notificaciones (activas/inactivas) y un botón para cambiarlo.
+
+Lista de contactos: ListaContactos.tsx
+Renderiza una lista de contactos con nombre y teléfono. Permite filtrar por nombre.
+
+Selector de colores: SelectorColores.tsx
+Muestra varios botones de color y cambia el fondo de la tarjeta al color seleccionado.
+
+Formulario con validación básica: FormularioValidacion.tsx
+Formulario con nombre, correo y mensaje. Valida que los campos no estén vacíos antes de enviar.
+
+Contador de caracteres: ContadorCaracteres.tsx
+Un textarea que muestre la cantidad de caracteres que se están escribiendo en tiempo real.
+
+Galería de imágenes: GaleriaImagenes.tsx
+Muestra varias imágenes en un grid. Al hacer clic en una, se muestra en grande en un modal.
+
+Toggle de favoritos en lista: FavoritosLista.tsx
+Una lista de elementos con un icono de corazón que permita marcar/desmarcar como favorito.
+
+Reloj con zona horaria: RelojZona.tsx
+Muestra la hora actual de una zona horaria seleccionable mediante un dropdown.
+
+Mini quiz de preguntas: MiniQuiz.tsx
+Muestra una pregunta con 3 opciones y un botón para validar si la respuesta es correcta.
+
+Tarjeta de perfil editable: PerfilEditable.tsx
+Permite modificar nombre, correo y descripción de un usuario y ver los cambios en tiempo real.
+
+Ejercicios Difíciles (10 ejercicios)
+
+Carrito de productos con descuento: CarritoDescuento.tsx
+Agrega productos a un carrito y aplica un descuento si el total supera cierta cantidad.
+
+Feed con scroll infinito: FeedInfinito.tsx
+Simula cargar posts a medida que se hace scroll hacia abajo usando useEffect y setTimeout.
+
+Sistema de calificación: SistemaCalificacion.tsx
+Permite calificar productos de 1 a 5 estrellas y mostrar el promedio de calificaciones en tiempo real.
+
+Buscador con debounce: BuscadorDebounce.tsx
+Input que filtre resultados pero solo actualice la búsqueda después de 500ms sin escribir.
+
+Gestor de tareas con prioridad: TareasPrioridad.tsx
+Lista de tareas donde se pueda asignar una prioridad (alta, media, baja) y filtrar por ella.
+
+Tarjeta con animación de progreso: ProgresoAnimado.tsx
+Muestra una barra de progreso que se llene con animación al hacer clic en un botón.
+
+Chat simulado: ChatSimulado.tsx
+Simula un chat donde se agregan mensajes y el scroll baja automáticamente al mensaje más reciente.
+
+Formulario dinámico: FormularioDinamico.tsx
+Permite agregar campos de formulario adicionales según necesidad y mostrar los datos ingresados.
+
+Perfil con seguidores y publicaciones: PerfilCompleto.tsx
+Tarjeta de usuario que muestre número de seguidores y publicaciones, con botones de seguir y agregar post.
+
+Simulador de tienda con carrito persistente: TiendaPersistente.tsx
+Sistema completo donde se agregan productos a un carrito y el estado persiste aunque se recargue la página usando localStorage.
