@@ -163,3 +163,108 @@ Tarjeta de usuario que muestre número de seguidores y publicaciones, con botone
 
 Simulador de tienda con carrito persistente: TiendaPersistente.tsx
 Sistema completo donde se agregan productos a un carrito y el estado persiste aunque se recargue la página usando localStorage.
+
+
+
+
+
+
+-----------------------------------------------
+
+EJERCIOS DE GPT PARTE 2
+
+Ejercicios Fáciles/Creativos (10 ejercicios)
+
+Tarjeta de clima con iconos animados: ClimaAnimado.tsx
+Muestra clima aleatorio (sol, lluvia, nieve) con iconos animados CSS. Botón para cambiar clima.
+
+Mini generador de memes: GeneradorMemes.tsx
+Input para texto superior e inferior y una imagen de fondo, mostrando el meme en tiempo real.
+
+Contador de pasos simulado: ContadorPasos.tsx
+Botón que simula “caminar” aumentando un contador de pasos. Animación de pie caminando con CSS.
+
+Tarjeta de Pokémon aleatorio: PokemonAleatorio.tsx
+Muestra nombre, tipo y imagen de un Pokémon aleatorio usando una API pública (pokeapi.co).
+
+Rueda de colores giratoria: RuedaColores.tsx
+Muestra un círculo dividido en colores. Al hacer clic, gira y selecciona un color al azar.
+
+Mini diario de gratitud: DiarioGratitud.tsx
+Input para escribir algo diario y mostrarlo en tarjetas, ordenado por fecha.
+
+Indicador de clima lunar: ClimaLunar.tsx
+Muestra fases de la luna según fecha actual, con animaciones de transición suave.
+
+Selector de animal al azar: AnimalRandom.tsx
+Muestra un animal aleatorio de una lista, con su foto y sonido (efecto audio al hacer clic).
+
+Mini tablero de tareas con drag & drop: TableroTareas.tsx
+Lista de tareas que se pueden arrastrar y soltar para cambiar de orden.
+
+Caja de sorpresa animada: CajaSorpresa.tsx
+Botón que abre una “caja” animada y muestra un mensaje o imagen sorpresa.
+
+Ejercicios Normales/Creativos (10 ejercicios)
+
+Carrusel de imágenes con transición: CarruselImagenes.tsx
+Muestra un slider de imágenes con animaciones al cambiar de foto automáticamente o con flechas.
+
+Mini juego “Adivina el número”: AdivinaNumero.tsx
+Input para adivinar un número aleatorio. Indica si es mayor, menor o correcto. Guarda intentos.
+
+Reloj mundial con zonas horarias: RelojMundial.tsx
+Muestra relojes de diferentes ciudades, actualizados en tiempo real.
+
+Sistema de “like” con animación de corazón: LikeAnimado.tsx
+Botón de like que reproduce animación de corazón al hacer clic y suma el contador.
+
+Lista de recetas con filtro por categoría: ListaRecetas.tsx
+Muestra recetas en tarjetas. Dropdown para filtrar por desayuno, almuerzo, cena.
+
+Mini quiz con temporizador: QuizTemporizado.tsx
+Preguntas con varias opciones y tiempo límite para responder cada una.
+
+Tablero de notas adhesivas: NotasAdhesivas.tsx
+Permite crear, editar y mover notas en un tablero estilo post-it.
+
+Animación de progreso circular: ProgresoCircular.tsx
+Barra de progreso circular animada que se llena al hacer clic en un botón.
+
+Simulador de moneda virtual: SimuladorMoneda.tsx
+Permite “comprar” y “vender” monedas virtuales, mostrando balance y fluctuación aleatoria.
+
+Mini galería con efecto hover: GaleriaHover.tsx
+Tarjetas con imágenes que al pasar el mouse muestran información adicional con animación.
+
+Ejercicios Difíciles/Creativos (10 ejercicios)
+
+Feed de posts con reacción animada: FeedReaccion.tsx
+Cada post permite dar like, love o sorpresa con animaciones, y suma el contador correspondiente.
+
+Sistema de comentarios con respuestas: ComentariosAnidados.tsx
+Permite agregar comentarios y responder a cada comentario de manera anidada.
+
+Tienda con filtrado dinámico y carrito: TiendaFiltroCarrito.tsx
+Filtra productos por categoría y permite agregarlos a un carrito con total y animaciones.
+
+Juego de memoria de cartas: JuegoMemoria.tsx
+Tarjetas volteables que hay que emparejar. Al emparejar, animación de fade-out.
+
+Mini editor de imágenes: EditorImagen.tsx
+Permite subir una imagen y aplicar filtros (blanco y negro, sepia, saturación) en tiempo real.
+
+Simulador de clima con API: SimuladorClimaAPI.tsx
+Consume una API de clima y muestra información con iconos animados según el estado del clima.
+
+Perfil con seguidores y publicaciones animadas: PerfilAnimado.tsx
+Tarjeta de usuario que muestra posts, seguidores y botón de seguir con animaciones de transición.
+
+Lista de tareas con prioridad y drag & drop: TareasDragDrop.tsx
+Lista donde se pueden arrastrar tareas entre categorías (pendientes, en progreso, completadas) y asignar prioridad con colores.
+
+Mini chat con simulación de respuesta automática: ChatAuto.tsx
+Al enviar un mensaje, la “IA” responde después de unos segundos con mensajes predefinidos.
+
+Simulador de votación con resultados en tiempo real: SimuladorVotacion.tsx
+Vota entre varias opciones y muestra un gráfico de barras animado con los porcentajes en tiempo real.

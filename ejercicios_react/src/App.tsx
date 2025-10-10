@@ -49,6 +49,27 @@ import RelojZona from "./ComponentesGPT/DSRelojZona";
 import MiniQuiz from "./ComponentesGPT/DTMiniQuiz";
 import PerfilEditable from "./ComponentesGPT/DUPerfilEditable";
 
+//adicionales con GPT DOS
+import ClimaAnimado from "./ComponentesGPTDOS/EAClimaAnimado";
+import GeneradorMemes from "./ComponentesGPTDOS/EBGeneradorMemes";
+import ContadorPasos from "./ComponentesGPTDOS/ECContadorPasos";
+import PokemonAleatorio from "./ComponentesGPTDOS/EEPokemonAleatorio";
+import RuedaColores from "./ComponentesGPTDOS/EFRuedaColores";
+import DiarioGratitud from "./ComponentesGPTDOS/EGDiarioGratitud";
+import ClimaLunar from "./ComponentesGPTDOS/EHClimaLunar";
+import AnimalRandom from "./ComponentesGPTDOS/EIAnimalRandom";
+import TableroTareas from "./ComponentesGPTDOS/EJTableroTareas";
+import CajaSorpresa from "./ComponentesGPTDOS/EKCajaSorpresa";
+import CarruselImagenes from "./ComponentesGPTDOS/ELCarruselImagenes";
+import AdivinaNumero from "./ComponentesGPTDOS/EMAdivinaNumero";
+import RelojMundial from "./ComponentesGPTDOS/ENRelojMundial";
+import LikeAnimado from "./ComponentesGPTDOS/EOLikeAnimado";
+import ListaRecetas from "./ComponentesGPTDOS/EPListaRecetas";
+import QuizTemporizado from "./ComponentesGPTDOS/EQQuizTemporizado";
+import NotasAdhesivas from "./ComponentesGPTDOS/ERNotasAdhesivas";
+import ProgresoCircular from "./ComponentesGPTDOS/ESProgresoCircular";
+import SimuladorMoneda from "./ComponentesGPTDOS/ETSimuladorMoneda";
+import GaleriaHover from "./ComponentesGPTDOS/EUGaleriaHover";
 
 export default function App() {
   const [ejercicio, setEjercicio] = useState("1");
@@ -113,6 +134,26 @@ export default function App() {
           <option value="38: Adicional">38. Reloj por Zona Horaria</option>
           <option value="39: Adicional">39. Mini Quiz</option>
           <option value="40: Adicional">40. Perfil Editable</option>
+          <option value="41: Adicional">41. Clima Animado</option>
+          <option value="42: Adicional">42. Generador Memes</option>
+          <option value="43: Adicional">43. Contador Pasos</option>
+          <option value="44: Adicional">44. Pokémon Aleatorio</option>
+          <option value="45: Adicional">45. Rueda Colores</option>
+          <option value="46: Adicional">46. Diario Gratitud</option>
+          <option value="47: Adicional">47. Clima Lunar</option>
+          <option value="48: Adicional">48. Animal Random</option>
+          <option value="49: Adicional">49. Tablero Tareas</option>
+          <option value="50: Adicional">50. Caja Sorpresa</option>
+          <option value="51: Adicional">51. Carrusel Imágenes</option>
+          <option value="52: Adicional">52. Adivina Número</option>
+          <option value="53: Adicional">53. Reloj Mundial</option>
+          <option value="54: Adicional">54. Like Animado</option>
+          <option value="55: Adicional">55. Lista Recetas</option>
+          <option value="56: Adicional">56. Quiz Temporizado</option>
+          <option value="57: Adicional">57. Notas Adhesivas</option>
+          <option value="58: Adicional">58. Progreso Circular</option>
+          <option value="59: Adicional">59. Simulador Moneda</option>
+          <option value="60: Adicional">60. Galería Hover</option>
         </select>
       </div>
 
@@ -158,6 +199,26 @@ export default function App() {
         {ejercicio === "38: Adicional" && <RelojZona />}
         {ejercicio === "39: Adicional" && <MiniQuiz />}
         {ejercicio === "40: Adicional" && <PerfilEditable />}
+        {ejercicio === "41: Adicional" && <ClimaAnimado />}
+        {ejercicio === "42: Adicional" && <GeneradorMemes />}
+        {ejercicio === "43: Adicional" && <ContadorPasos />}
+        {ejercicio === "44: Adicional" && <PokemonAleatorio />}
+        {ejercicio === "45: Adicional" && <RuedaColores />}
+        {ejercicio === "46: Adicional" && <DiarioGratitud />}
+        {ejercicio === "47: Adicional" && <ClimaLunar />}
+        {ejercicio === "48: Adicional" && <AnimalRandom />}
+        {ejercicio === "49: Adicional" && <TableroTareas />}
+        {ejercicio === "50: Adicional" && <CajaSorpresa />}
+        {ejercicio === "51: Adicional" && <CarruselImagenes />}
+        {ejercicio === "52: Adicional" && <AdivinaNumero />}
+        {ejercicio === "53: Adicional" && <RelojMundial />}
+        {ejercicio === "54: Adicional" && <LikeAnimado />}
+        {ejercicio === "55: Adicional" && <ListaRecetas />}
+        {ejercicio === "56: Adicional" && <QuizTemporizado />}
+        {ejercicio === "57: Adicional" && <NotasAdhesivas />}
+        {ejercicio === "58: Adicional" && <ProgresoCircular />}
+        {ejercicio === "59: Adicional" && <SimuladorMoneda />}
+        {ejercicio === "60: Adicional" && <GaleriaHover />}
    
       </div>
     </div>
